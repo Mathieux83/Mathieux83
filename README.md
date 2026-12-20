@@ -8,8 +8,14 @@
   <a href="https://mathieux-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/mathieux-carpentier"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:car.math@icloud.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email"></a>
-  <a href="https://www.paypal.com/donate/?hosted_button_id=WR84RSGZ8HHQL"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal">
   </a>
+<p align="center">
+  <a href="https://www.paypal.com/donate/?hosted_button_id=WR84RSGZ8HHQL"><img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate with PayPal">
+</p>
+</p>
+<p align="center">
+  <img src="https://img.shields.io/github/stars/Mathieux83/Ytap?style=for-the-badge&logo=github&label=Stars&color=yellow" alt="Stars">
+  <img src="https://img.shields.io/github/followers/Mathieux83?style=for-the-badge&logo=github&label=Followers&color=6C63FF" alt="Followers">
 </p>
 
 ---
@@ -70,10 +76,13 @@ I like building small, focused tools that solve a real problem — usually from 
 - Available on PyPI: **[pypi.org/project/ytap](https://pypi.org/project/ytap/)** — `pip install ytap`
 
 <p>
+  <a href="https://www.codefactor.io/repository/github/mathieux83/ytap"><img src="https://www.codefactor.io/repository/github/mathieux83/ytap/badge" alt="CodeFactor" /></a>
   <a href="https://github.com/Mathieux83/Ytap"><img src="https://img.shields.io/badge/Repository-Ytap-181717?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://pypi.org/project/ytap/"><img src="https://img.shields.io/badge/PyPI-ytap-3775A9?style=flat-square&logo=pypi&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/github/stars/Mathieux83/Ytap?style=flat-square&label=Stars&color=yellow&logo=github" alt="Stars">
 </p>
+
 
 ### 📺 [Anime-Sama CLI API](https://github.com/Mathieux83/anime-sama_api) — anime downloader
 
@@ -84,9 +93,11 @@ I like building small, focused tools that solve a real problem — usually from 
 - Available on PyPI: **[pypi.org/project/anime-sama-cli-api](https://pypi.org/project/anime-sama-cli-api/)** — `pip install 'anime-sama-cli-api[cli]'`
 
 <p>
+  <a href="https://www.codefactor.io/repository/github/mathieux83/anime-sama_api/overview/main"><img src="https://www.codefactor.io/repository/github/mathieux83/anime-sama_api/badge/main" alt="CodeFactor" /></a>
   <a href="https://github.com/Mathieux83/anime-sama_api"><img src="https://img.shields.io/badge/Repository-anime--sama__api-181717?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://pypi.org/project/anime-sama-cli-api/"><img src="https://img.shields.io/badge/PyPI-anime--sama--cli--api-3775A9?style=flat-square&logo=pypi&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+  <img src="https://img.shields.io/github/stars/Mathieux83/anime-sama_api?style=flat-square&label=Stars&color=yellow&logo=github" alt="Stars">
 </p>
 
 ### 🖼️ [LivePaper](https://github.com/Mathieux83/LivePaper) — live wallpapers in Rust
@@ -95,8 +106,10 @@ I like building small, focused tools that solve a real problem — usually from 
 - Full setup .exe [here](https://github.com/Mathieux83/LivePaper/releases)
 
 <p>
-  <a href="https://github.com/Mathieux83/LivePaper/release"><img src="https://img.shields.io/badge/Repository-LivePaper-181717?style=flat-square&logo=github&logoColor=white"></a>
+  <a href="https://www.codefactor.io/repository/github/mathieux83/livepaper"><img src="https://www.codefactor.io/repository/github/mathieux83/livepaper/badge" alt="CodeFactor" /></a>
+  <a href="https://github.com/Mathieux83/LivePaper/releases"><img src="https://img.shields.io/badge/Repository-LivePaper-181717?style=flat-square&logo=github&logoColor=white"></a>
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white">
+  <img src="https://img.shields.io/github/stars/Mathieux83/LivePaper?style=flat-square&label=Stars&color=yellow&logo=github" alt="Stars">
 </p>
 
 ### 🗺️ [Leonida Map Tracker](https://github.com/dimouch-design/Leonida-Map-Tracker)
@@ -105,11 +118,17 @@ An interactive map tracker for the Leonida region, built to follow collectibles 
 
 > I contributed to this project.
 
+<p>
+  <a href="https://www.codefactor.io/repository/github/dimouch-design/leonida-map-tracker"><img src="https://www.codefactor.io/repository/github/dimouch-design/leonida-map-tracker/badge" alt="CodeFactor" /></a>
+  <img src="https://img.shields.io/github/stars/dimouch-design/Leonida-Map-Tracker?style=flat-square&label=Stars&color=yellow&logo=github" alt="Stars">
+</p>
+
 ### 🌐 [Personal Portfolio](https://github.com/Mathieux83/Personal-Portfolio) — my corner of the web
 
 > The source of [mathieux-portfolio.vercel.app](https://mathieux-portfolio.vercel.app/), built with TypeScript.
 
 <p>
+  <a href="https://www.codefactor.io/repository/github/mathieux83/personal-portfolio"><img src="https://www.codefactor.io/repository/github/mathieux83/personal-portfolio/badge" alt="CodeFactor" /></a>
   <a href="https://github.com/Mathieux83/Personal-Portfolio"><img src="https://img.shields.io/badge/Repository-Personal--Portfolio-181717?style=flat-square&logo=github&logoColor=white"></a>
   <a href="https://mathieux-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Live-Site-6C63FF?style=flat-square&logo=vercel&logoColor=white"></a>
   <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
