@@ -136,11 +136,15 @@ An interactive map tracker for the Leonida region, built to follow collectibles 
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Mathieux83&theme=material-palenight&hide_border=true" alt="Streak" height="170">
+  <img src="https://streak-stats.demolab.com/?user=Mathieux83&theme=material-palenight&hide_border=true" alt="Streak" height="170">
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Mathieux83&theme=material-palenight&hide_border=true&area=true" alt="Contribution graph">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mathieux83&theme=material_palenight" alt="Profile summary">
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/6C63FF/Mathieux83" alt="Contribution heatmap">
 </p>
 
 <p align="left">
